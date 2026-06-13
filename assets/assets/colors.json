@@ -1,0 +1,762 @@
+[
+  {
+    "fashionName": "AliceBlue",
+    "standardName": "Alice Blue",
+    "hex": "#F0F8FF"
+  },
+  {
+    "fashionName": "AntiqueWhite",
+    "standardName": "Antique White",
+    "hex": "#FAEBD7"
+  },
+  {
+    "fashionName": "Aqua",
+    "standardName": "Aqua",
+    "hex": "#00FFFF"
+  },
+  {
+    "fashionName": "Aquamarine",
+    "standardName": "Aquamarine",
+    "hex": "#7FFFD4"
+  },
+  {
+    "fashionName": "Azure",
+    "standardName": "Azure",
+    "hex": "#F0FFFF"
+  },
+  {
+    "fashionName": "Beige",
+    "standardName": "Beige",
+    "hex": "#F5F5DC"
+  },
+  {
+    "fashionName": "Bisque",
+    "standardName": "Bisque",
+    "hex": "#FFE4C4"
+  },
+  {
+    "fashionName": "Black",
+    "standardName": "Black",
+    "hex": "#000000"
+  },
+  {
+    "fashionName": "BlanchedAlmond",
+    "standardName": "Blanched Almond",
+    "hex": "#FFEBCD"
+  },
+  {
+    "fashionName": "Blue",
+    "standardName": "Blue",
+    "hex": "#0000FF"
+  },
+  {
+    "fashionName": "BlueViolet",
+    "standardName": "Blue Violet",
+    "hex": "#8A2BE2"
+  },
+  {
+    "fashionName": "Brown",
+    "standardName": "Brown",
+    "hex": "#A52A2A"
+  },
+  {
+    "fashionName": "BurlyWood",
+    "standardName": "Burly Wood",
+    "hex": "#DEB887"
+  },
+  {
+    "fashionName": "CadetBlue",
+    "standardName": "Cadet Blue",
+    "hex": "#5F9EA0"
+  },
+  {
+    "fashionName": "Chartreuse",
+    "standardName": "Chartreuse",
+    "hex": "#7FFF00"
+  },
+  {
+    "fashionName": "Chocolate",
+    "standardName": "Chocolate",
+    "hex": "#D2691E"
+  },
+  {
+    "fashionName": "Coral",
+    "standardName": "Coral",
+    "hex": "#FF7F50"
+  },
+  {
+    "fashionName": "CornflowerBlue",
+    "standardName": "Cornflower Blue",
+    "hex": "#6495ED"
+  },
+  {
+    "fashionName": "Cornsilk",
+    "standardName": "Cornsilk",
+    "hex": "#FFF8DC"
+  },
+  {
+    "fashionName": "Crimson",
+    "standardName": "Crimson",
+    "hex": "#DC143C"
+  },
+  {
+    "fashionName": "Cyan",
+    "standardName": "Cyan",
+    "hex": "#00FFFF"
+  },
+  {
+    "fashionName": "DarkBlue",
+    "standardName": "Dark Blue",
+    "hex": "#00008B"
+  },
+  {
+    "fashionName": "DarkCyan",
+    "standardName": "Dark Cyan",
+    "hex": "#008B8B"
+  },
+  {
+    "fashionName": "DarkGoldenRod",
+    "standardName": "Dark Golden Rod",
+    "hex": "#B8860B"
+  },
+  {
+    "fashionName": "DarkGray",
+    "standardName": "Dark Gray",
+    "hex": "#A9A9A9"
+  },
+  {
+    "fashionName": "DarkGreen",
+    "standardName": "Dark Green",
+    "hex": "#006400"
+  },
+  {
+    "fashionName": "DarkKhaki",
+    "standardName": "Dark Khaki",
+    "hex": "#BDB76B"
+  },
+  {
+    "fashionName": "DarkMagenta",
+    "standardName": "Dark Magenta",
+    "hex": "#8B008B"
+  },
+  {
+    "fashionName": "DarkOliveGreen",
+    "standardName": "Dark Olive Green",
+    "hex": "#556B2F"
+  },
+  {
+    "fashionName": "DarkOrange",
+    "standardName": "Dark Orange",
+    "hex": "#FF8C00"
+  },
+  {
+    "fashionName": "DarkOrchid",
+    "standardName": "Dark Orchid",
+    "hex": "#9932CC"
+  },
+  {
+    "fashionName": "DarkRed",
+    "standardName": "Dark Red",
+    "hex": "#8B0000"
+  },
+  {
+    "fashionName": "DarkSalmon",
+    "standardName": "Dark Salmon",
+    "hex": "#E9967A"
+  },
+  {
+    "fashionName": "DarkSeaGreen",
+    "standardName": "Dark Sea Green",
+    "hex": "#8FBC8F"
+  },
+  {
+    "fashionName": "DarkSlateBlue",
+    "standardName": "Dark Slate Blue",
+    "hex": "#483D8B"
+  },
+  {
+    "fashionName": "DarkSlateGray",
+    "standardName": "Dark Slate Gray",
+    "hex": "#2F4F4F"
+  },
+  {
+    "fashionName": "DarkTurquoise",
+    "standardName": "Dark Turquoise",
+    "hex": "#00CED1"
+  },
+  {
+    "fashionName": "DarkViolet",
+    "standardName": "Dark Violet",
+    "hex": "#9400D3"
+  },
+  {
+    "fashionName": "DeepPink",
+    "standardName": "Deep Pink",
+    "hex": "#FF1493"
+  },
+  {
+    "fashionName": "DeepSkyBlue",
+    "standardName": "Deep Sky Blue",
+    "hex": "#00BFFF"
+  },
+  {
+    "fashionName": "DimGray",
+    "standardName": "Dim Gray",
+    "hex": "#696969"
+  },
+  {
+    "fashionName": "DodgerBlue",
+    "standardName": "Dodger Blue",
+    "hex": "#1E90FF"
+  },
+  {
+    "fashionName": "FireBrick",
+    "standardName": "Fire Brick",
+    "hex": "#B22222"
+  },
+  {
+    "fashionName": "FloralWhite",
+    "standardName": "Floral White",
+    "hex": "#FFFAF0"
+  },
+  {
+    "fashionName": "ForestGreen",
+    "standardName": "Forest Green",
+    "hex": "#228B22"
+  },
+  {
+    "fashionName": "Fuchsia",
+    "standardName": "Fuchsia",
+    "hex": "#FF00FF"
+  },
+  {
+    "fashionName": "Gainsboro",
+    "standardName": "Gainsboro",
+    "hex": "#DCDCDC"
+  },
+  {
+    "fashionName": "GhostWhite",
+    "standardName": "Ghost White",
+    "hex": "#F8F8FF"
+  },
+  {
+    "fashionName": "Gold",
+    "standardName": "Gold",
+    "hex": "#FFD700"
+  },
+  {
+    "fashionName": "GoldenRod",
+    "standardName": "Golden Rod",
+    "hex": "#DAA520"
+  },
+  {
+    "fashionName": "Gray",
+    "standardName": "Gray",
+    "hex": "#808080"
+  },
+  {
+    "fashionName": "Green",
+    "standardName": "Green",
+    "hex": "#008000"
+  },
+  {
+    "fashionName": "GreenYellow",
+    "standardName": "Green Yellow",
+    "hex": "#ADFF2F"
+  },
+  {
+    "fashionName": "HoneyDew",
+    "standardName": "Honey Dew",
+    "hex": "#F0FFF0"
+  },
+  {
+    "fashionName": "HotPink",
+    "standardName": "Hot Pink",
+    "hex": "#FF69B4"
+  },
+  {
+    "fashionName": "IndianRed",
+    "standardName": "Indian Red",
+    "hex": "#CD5C5C"
+  },
+  {
+    "fashionName": "Indigo",
+    "standardName": "Indigo",
+    "hex": "#4B0082"
+  },
+  {
+    "fashionName": "Ivory",
+    "standardName": "Ivory",
+    "hex": "#FFFFF0"
+  },
+  {
+    "fashionName": "Khaki",
+    "standardName": "Khaki",
+    "hex": "#F0E68C"
+  },
+  {
+    "fashionName": "Lavender",
+    "standardName": "Lavender",
+    "hex": "#E6E6FA"
+  },
+  {
+    "fashionName": "LavenderBlush",
+    "standardName": "Lavender Blush",
+    "hex": "#FFF0F5"
+  },
+  {
+    "fashionName": "LawnGreen",
+    "standardName": "Lawn Green",
+    "hex": "#7CFC00"
+  },
+  {
+    "fashionName": "LemonChiffon",
+    "standardName": "Lemon Chiffon",
+    "hex": "#FFFACD"
+  },
+  {
+    "fashionName": "LightBlue",
+    "standardName": "Light Blue",
+    "hex": "#ADD8E6"
+  },
+  {
+    "fashionName": "LightCoral",
+    "standardName": "Light Coral",
+    "hex": "#F08080"
+  },
+  {
+    "fashionName": "LightCyan",
+    "standardName": "Light Cyan",
+    "hex": "#E0FFFF"
+  },
+  {
+    "fashionName": "LightGoldenRodYellow",
+    "standardName": "Light Golden Rod Yellow",
+    "hex": "#FAFAD2"
+  },
+  {
+    "fashionName": "LightGray",
+    "standardName": "Light Gray",
+    "hex": "#D3D3D3"
+  },
+  {
+    "fashionName": "LightGreen",
+    "standardName": "Light Green",
+    "hex": "#90EE90"
+  },
+  {
+    "fashionName": "LightPink",
+    "standardName": "Light Pink",
+    "hex": "#FFB6C1"
+  },
+  {
+    "fashionName": "LightSalmon",
+    "standardName": "Light Salmon",
+    "hex": "#FFA07A"
+  },
+  {
+    "fashionName": "LightSeaGreen",
+    "standardName": "Light Sea Green",
+    "hex": "#20B2AA"
+  },
+  {
+    "fashionName": "LightSkyBlue",
+    "standardName": "Light Sky Blue",
+    "hex": "#87CEFA"
+  },
+  {
+    "fashionName": "LightSlateGray",
+    "standardName": "Light Slate Gray",
+    "hex": "#778899"
+  },
+  {
+    "fashionName": "LightSteelBlue",
+    "standardName": "Light Steel Blue",
+    "hex": "#B0C4DE"
+  },
+  {
+    "fashionName": "LightYellow",
+    "standardName": "Light Yellow",
+    "hex": "#FFFFE0"
+  },
+  {
+    "fashionName": "Lime",
+    "standardName": "Lime",
+    "hex": "#00FF00"
+  },
+  {
+    "fashionName": "LimeGreen",
+    "standardName": "Lime Green",
+    "hex": "#32CD32"
+  },
+  {
+    "fashionName": "Linen",
+    "standardName": "Linen",
+    "hex": "#FAF0E6"
+  },
+  {
+    "fashionName": "Magenta",
+    "standardName": "Magenta",
+    "hex": "#FF00FF"
+  },
+  {
+    "fashionName": "Maroon",
+    "standardName": "Maroon",
+    "hex": "#800000"
+  },
+  {
+    "fashionName": "MediumAquaMarine",
+    "standardName": "Medium Aqua Marine",
+    "hex": "#66CDAA"
+  },
+  {
+    "fashionName": "MediumBlue",
+    "standardName": "Medium Blue",
+    "hex": "#0000CD"
+  },
+  {
+    "fashionName": "MediumOrchid",
+    "standardName": "Medium Orchid",
+    "hex": "#BA55D3"
+  },
+  {
+    "fashionName": "MediumPurple",
+    "standardName": "Medium Purple",
+    "hex": "#9370DB"
+  },
+  {
+    "fashionName": "MediumSeaGreen",
+    "standardName": "Medium Sea Green",
+    "hex": "#3CB371"
+  },
+  {
+    "fashionName": "MediumSlateBlue",
+    "standardName": "Medium Slate Blue",
+    "hex": "#7B68EE"
+  },
+  {
+    "fashionName": "MediumSpringGreen",
+    "standardName": "Medium Spring Green",
+    "hex": "#00FA9A"
+  },
+  {
+    "fashionName": "MediumTurquoise",
+    "standardName": "Medium Turquoise",
+    "hex": "#48D1CC"
+  },
+  {
+    "fashionName": "MediumVioletRed",
+    "standardName": "Medium Violet Red",
+    "hex": "#C71585"
+  },
+  {
+    "fashionName": "MidnightBlue",
+    "standardName": "Midnight Blue",
+    "hex": "#191970"
+  },
+  {
+    "fashionName": "MintCream",
+    "standardName": "Mint Cream",
+    "hex": "#F5FFFA"
+  },
+  {
+    "fashionName": "MistyRose",
+    "standardName": "Misty Rose",
+    "hex": "#FFE4E1"
+  },
+  {
+    "fashionName": "Moccasin",
+    "standardName": "Moccasin",
+    "hex": "#FFE4B5"
+  },
+  {
+    "fashionName": "NavajoWhite",
+    "standardName": "Navajo White",
+    "hex": "#FFDEAD"
+  },
+  {
+    "fashionName": "Navy",
+    "standardName": "Navy",
+    "hex": "#000080"
+  },
+  {
+    "fashionName": "OldLace",
+    "standardName": "Old Lace",
+    "hex": "#FDF5E6"
+  },
+  {
+    "fashionName": "Olive",
+    "standardName": "Olive",
+    "hex": "#808000"
+  },
+  {
+    "fashionName": "OliveDrab",
+    "standardName": "Olive Drab",
+    "hex": "#6B8E23"
+  },
+  {
+    "fashionName": "Orange",
+    "standardName": "Orange",
+    "hex": "#FFA500"
+  },
+  {
+    "fashionName": "OrangeRed",
+    "standardName": "Orange Red",
+    "hex": "#FF4500"
+  },
+  {
+    "fashionName": "Orchid",
+    "standardName": "Orchid",
+    "hex": "#DA70D6"
+  },
+  {
+    "fashionName": "PaleGoldenRod",
+    "standardName": "Pale Golden Rod",
+    "hex": "#EEE8AA"
+  },
+  {
+    "fashionName": "PaleGreen",
+    "standardName": "Pale Green",
+    "hex": "#98FB98"
+  },
+  {
+    "fashionName": "PaleTurquoise",
+    "standardName": "Pale Turquoise",
+    "hex": "#AFEEEE"
+  },
+  {
+    "fashionName": "PaleVioletRed",
+    "standardName": "Pale Violet Red",
+    "hex": "#DB7093"
+  },
+  {
+    "fashionName": "PapayaWhip",
+    "standardName": "Papaya Whip",
+    "hex": "#FFEFD5"
+  },
+  {
+    "fashionName": "PeachPuff",
+    "standardName": "Peach Puff",
+    "hex": "#FFDAB9"
+  },
+  {
+    "fashionName": "Peru",
+    "standardName": "Peru",
+    "hex": "#CD853F"
+  },
+  {
+    "fashionName": "Pink",
+    "standardName": "Pink",
+    "hex": "#FFC0CB"
+  },
+  {
+    "fashionName": "Plum",
+    "standardName": "Plum",
+    "hex": "#DDA0DD"
+  },
+  {
+    "fashionName": "PowderBlue",
+    "standardName": "Powder Blue",
+    "hex": "#B0E0E6"
+  },
+  {
+    "fashionName": "Purple",
+    "standardName": "Purple",
+    "hex": "#800080"
+  },
+  {
+    "fashionName": "RebeccaPurple",
+    "standardName": "Rebecca Purple",
+    "hex": "#663399"
+  },
+  {
+    "fashionName": "Red",
+    "standardName": "Red",
+    "hex": "#FF0000"
+  },
+  {
+    "fashionName": "RosyBrown",
+    "standardName": "Rosy Brown",
+    "hex": "#BC8F8F"
+  },
+  {
+    "fashionName": "RoyalBlue",
+    "standardName": "Royal Blue",
+    "hex": "#4169E1"
+  },
+  {
+    "fashionName": "SaddleBrown",
+    "standardName": "Saddle Brown",
+    "hex": "#8B4513"
+  },
+  {
+    "fashionName": "Salmon",
+    "standardName": "Salmon",
+    "hex": "#FA8072"
+  },
+  {
+    "fashionName": "SandyBrown",
+    "standardName": "Sandy Brown",
+    "hex": "#F4A460"
+  },
+  {
+    "fashionName": "SeaGreen",
+    "standardName": "Sea Green",
+    "hex": "#2E8B57"
+  },
+  {
+    "fashionName": "SeaShell",
+    "standardName": "Sea Shell",
+    "hex": "#FFF5EE"
+  },
+  {
+    "fashionName": "Sienna",
+    "standardName": "Sienna",
+    "hex": "#A0522D"
+  },
+  {
+    "fashionName": "Silver",
+    "standardName": "Silver",
+    "hex": "#C0C0C0"
+  },
+  {
+    "fashionName": "SkyBlue",
+    "standardName": "Sky Blue",
+    "hex": "#87CEEB"
+  },
+  {
+    "fashionName": "SlateBlue",
+    "standardName": "Slate Blue",
+    "hex": "#6A5ACD"
+  },
+  {
+    "fashionName": "SlateGray",
+    "standardName": "Slate Gray",
+    "hex": "#708090"
+  },
+  {
+    "fashionName": "Snow",
+    "standardName": "Snow",
+    "hex": "#FFFAFA"
+  },
+  {
+    "fashionName": "SpringGreen",
+    "standardName": "Spring Green",
+    "hex": "#00FF7F"
+  },
+  {
+    "fashionName": "SteelBlue",
+    "standardName": "Steel Blue",
+    "hex": "#4682B4"
+  },
+  {
+    "fashionName": "Tan",
+    "standardName": "Tan",
+    "hex": "#D2B48C"
+  },
+  {
+    "fashionName": "Teal",
+    "standardName": "Teal",
+    "hex": "#008080"
+  },
+  {
+    "fashionName": "Thistle",
+    "standardName": "Thistle",
+    "hex": "#D8BFD8"
+  },
+  {
+    "fashionName": "Tomato",
+    "standardName": "Tomato",
+    "hex": "#FF6347"
+  },
+  {
+    "fashionName": "Turquoise",
+    "standardName": "Turquoise",
+    "hex": "#40E0D0"
+  },
+  {
+    "fashionName": "Violet",
+    "standardName": "Violet",
+    "hex": "#EE82EE"
+  },
+  {
+    "fashionName": "Wheat",
+    "standardName": "Wheat",
+    "hex": "#F5DEB3"
+  },
+  {
+    "fashionName": "White",
+    "standardName": "White",
+    "hex": "#FFFFFF"
+  },
+  {
+    "fashionName": "WhiteSmoke",
+    "standardName": "White Smoke",
+    "hex": "#F5F5F5"
+  },
+  {
+    "fashionName": "Yellow",
+    "standardName": "Yellow",
+    "hex": "#FFFF00"
+  },
+  {
+    "fashionName": "YellowGreen",
+    "standardName": "Yellow Green",
+    "hex": "#9ACD32"
+  },
+  {
+    "fashionName": "Bordeaux",
+    "standardName": "Dark Red",
+    "hex": "#4C1C24"
+  },
+  {
+    "fashionName": "Burgundy",
+    "standardName": "Dark Red",
+    "hex": "#800020"
+  },
+  {
+    "fashionName": "Mustard",
+    "standardName": "Dark Yellow",
+    "hex": "#FFDB58"
+  },
+  {
+    "fashionName": "Emerald",
+    "standardName": "Dark Green",
+    "hex": "#50C878"
+  },
+  {
+    "fashionName": "Sapphire",
+    "standardName": "Dark Blue",
+    "hex": "#0F52BA"
+  },
+  {
+    "fashionName": "Ruby",
+    "standardName": "Dark Red",
+    "hex": "#E0115F"
+  },
+  {
+    "fashionName": "Mauve",
+    "standardName": "Light Purple",
+    "hex": "#E0B0FF"
+  },
+  {
+    "fashionName": "Rust",
+    "standardName": "Dark Orange",
+    "hex": "#B7410E"
+  },
+  {
+    "fashionName": "Charcoal",
+    "standardName": "Dark Gray",
+    "hex": "#36454F"
+  },
+  {
+    "fashionName": "Cream",
+    "standardName": "Light Yellow",
+    "hex": "#FFFDD0"
+  },
+  {
+    "fashionName": "Taupe",
+    "standardName": "Dark Gray",
+    "hex": "#483C32"
+  }
+]
